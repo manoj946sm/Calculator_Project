@@ -1,0 +1,150 @@
+/* ===========================
+   Global Styles
+=========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* ===========================
+   Body
+=========================== */
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    background: linear-gradient(135deg, #4e54c8, #8f94fb);
+}
+
+/* ===========================
+   Calculator Container
+=========================== */
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container h2 {
+    margin-bottom: 20px;
+    color: white;
+    font-style: italic;
+}
+
+/* ===========================
+   Calculator Box
+=========================== */
+
+.calculator {
+    background: #262626;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* ===========================
+   Display
+=========================== */
+
+.display {
+    width: 100%;
+    height: 60px;
+    margin-bottom: 20px;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    font-size: 28px;
+    text-align: right;
+    background: white;
+}
+
+/* ===========================
+   Buttons Grid
+=========================== */
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 85px);
+    gap: 10px;
+}
+
+/* ===========================
+   Button
+=========================== */
+
+.btn {
+    height: 50px;
+    border: none;
+    border-radius: 8px;
+    background: #707070;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn:hover {
+    background: #4b4b4b;
+    transform: scale(1.05);
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+/* ===========================
+   Special Buttons
+=========================== */
+
+.operator {
+    background: #ff9800;
+}
+
+.operator:hover {
+    background: #f57c00;
+}
+
+.function {
+    background: #607d8b;
+}
+
+.function:hover {
+    background: #455a64;
+}
+
+.equals {
+    background: #4caf50;
+}
+
+.equals:hover {
+    background: #388e3c;
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media (max-width: 420px) {
+
+    .buttons {
+        grid-template-columns: repeat(4, 55px);
+        gap: 8px;
+    }
+
+    .btn {
+        height: 45px;
+        font-size: 16px;
+    }
+
+    .display {
+        font-size: 22px;
+    }
+}
